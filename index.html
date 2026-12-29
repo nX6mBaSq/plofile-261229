@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VJのプロフィール、出演履歴、映像サービス、ブッキングのご案内。">
+  <title>VJ PORTFOLIO</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="visuals.js" defer></script>
+</head>
+<body id="top">
+  <main>
+    <section class="hero" id="profile" aria-labelledby="profile-title">
+      <div class="calibration">
+        <div class="calibration-grid" aria-hidden="true"></div>
+        <div class="reticle">
+          <div class="avatar" role="img" aria-label="丸型プロフィールアイコンの掲載枠"></div>
+        </div>
+        <div class="gray-scale gray-scale-left" aria-hidden="true"></div>
+        <div class="gray-scale gray-scale-right" aria-hidden="true"></div>
+      </div>
+
+      <div class="profile-copy content">
+        <p class="profile-role">VJ / LIVE VISUALS</p>
+        <h1 id="profile-title">VJ NAME</h1>
+        <p class="profile-intro">映像のスタイルや活動内容を紹介するプロフィール文。</p>
+
+        <!-- Replace each placeholder with an anchor once its public profile URL is known. -->
+        <ul class="socials" aria-label="掲載予定のSNS">
+          <li>Instagram</li>
+          <li>その他のSNS</li>
+        </ul>
+        <p class="showreel">ショーリール準備中</p>
+      </div>
+    </section>
+
+    <div class="transition" aria-hidden="true"><canvas data-direction="right"></canvas></div>
+
+    <section class="content" id="live" aria-labelledby="live-title">
+      <h2 class="section-title" id="live-title"><span class="display" lang="en">LIVE ARCHIVE</span><span>出演履歴</span></h2>
+      <!-- Replace placeholder tiles with flyer images and confirmed event information. -->
+      <ul class="flyers">
+        <li><figure><div class="flyer" aria-hidden="true"></div><figcaption><strong>イベント名</strong><span>開催時期・会場・担当</span></figcaption></figure></li>
+        <li><figure><div class="flyer" aria-hidden="true"></div><figcaption><strong>イベント名</strong><span>開催時期・会場・担当</span></figcaption></figure></li>
+        <li><figure><div class="flyer" aria-hidden="true"></div><figcaption><strong>イベント名</strong><span>開催時期・会場・担当</span></figcaption></figure></li>
+        <li><figure><div class="flyer" aria-hidden="true"></div><figcaption><strong>イベント名</strong><span>開催時期・会場・担当</span></figcaption></figure></li>
+      </ul>
+    </section>
+
+    <div class="transition transition-tall" aria-hidden="true"><canvas data-direction="left"></canvas></div>
+
+    <section class="content" id="services" aria-labelledby="services-title">
+      <h2 class="section-title" id="services-title"><span class="display" lang="en">SERVICES</span><span>サービス</span></h2>
+      <ul class="services">
+        <li>
+          <h3>映像オペレーション</h3>
+          <p>ライブやイベントでのVJ出演・映像演出。</p>
+        </li>
+        <li>
+          <h3>映像制作</h3>
+          <p>イベントや演出で使用する映像素材の制作。</p>
+        </li>
+        <li>
+          <h3>LED導入のご相談</h3>
+          <p>施工・レンタル・販売は、内容に応じて協力会社と連携します。</p>
+        </li>
+      </ul>
+    </section>
+
+    <div class="transition transition-tall" aria-hidden="true"><canvas data-direction="right"></canvas></div>
+
+    <section class="content booking" id="booking" aria-labelledby="booking-title">
+      <h2 class="section-title" id="booking-title"><span class="display" lang="en">BOOKING</span><span>お問い合わせ</span></h2>
+      <p>出演日程・会場・ご依頼内容を添えてご相談ください。</p>
+      <!-- Once the DM URL is confirmed, replace this button with an anchor using the same class. -->
+      <button class="booking-action" type="button" disabled aria-describedby="booking-status">InstagramのDMで相談する</button>
+      <p class="booking-status" id="booking-status">連絡先の掲載準備中</p>
+    </section>
+  </main>
+
+  <footer class="content site-footer">
+    <small>© VJ NAME</small>
+    <a href="#top">先頭へ戻る</a>
+  </footer>
+</body>
+</html>
