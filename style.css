@@ -161,11 +161,10 @@ h1 {
   letter-spacing: -.045em;
 }
 .flyers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem .625rem; }
-.flyers li { --flyer-tone: #353535; min-width: 0; }
-.flyers li:nth-child(2) { --flyer-tone: #5b5b5b; }
-.flyers li:nth-child(3) { --flyer-tone: #494949; }
-.flyers li:nth-child(4) { --flyer-tone: #747474; }
-.flyer { aspect-ratio: 1; background: var(--flyer-tone); }
+.flyers li { min-width: 0; }
+.work-link { display: block; text-decoration: none; }
+.work-link:hover strong, .work-link:focus-visible strong { text-decoration: underline; text-underline-offset: .2em; }
+.flyer { aspect-ratio: 1; background: #151515; }
 figcaption { display: grid; gap: .125rem; margin-top: .45rem; line-height: 1.5; overflow-wrap: anywhere; }
 figcaption strong { font-size: 1rem; }
 figcaption span, .booking-status { color: var(--muted); font-size: .875rem; }
