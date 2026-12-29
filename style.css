@@ -118,10 +118,34 @@ h1 {
 }
 .profile-intro { max-width: 24em; margin-inline: auto; font-size: 1rem; line-height: 1.75; text-wrap: balance; }
 .socials { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem .85rem; margin-top: 1.15rem; }
-.socials li, .socials a { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; }
-.socials li { border-block: 1px solid #666; padding-inline: .65rem; font: .875rem/1.4 var(--mono-font); }
-.socials a { text-decoration: none; }
-.socials a:hover { text-decoration: underline; }
+.social-icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  aspect-ratio: 1;
+  border: 1px solid #777;
+  border-radius: 50%;
+  color: var(--ink);
+}
+.social-icon:is(a):hover { border-color: #fff; background: #242424; }
+.social-icon::before, .social-icon::after { content: ""; grid-area: 1 / 1; }
+.social-instagram::before {
+  width: 1.1rem;
+  aspect-ratio: 1;
+  border: 1.5px solid currentColor;
+  border-radius: .35rem;
+  background: radial-gradient(circle at 78% 22%, currentColor 1px, transparent 1.1px);
+}
+.social-instagram::after { width: .38rem; aspect-ratio: 1; border: 1.5px solid currentColor; border-radius: 50%; }
+.social-other::before, .social-other::after {
+  width: .58rem;
+  height: .33rem;
+  border: 1.5px solid currentColor;
+  border-radius: .3rem;
+  transform: translate(-.18rem, .18rem) rotate(-45deg);
+}
+.social-other::after { transform: translate(.18rem, -.18rem) rotate(-45deg); }
 .showreel { margin-top: 1.125rem; color: var(--muted); font-size: .875rem; }
 
 .transition { position: relative; height: clamp(5.25rem, 19vw, 9rem); }
