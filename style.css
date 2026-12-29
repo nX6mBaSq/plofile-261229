@@ -166,7 +166,7 @@ h1 {
 .work-link:hover strong, .work-link:focus-visible strong { text-decoration: underline; text-underline-offset: .2em; }
 .flyer { aspect-ratio: 1; background: #151515; }
 figcaption { display: grid; gap: .125rem; margin-top: .45rem; line-height: 1.5; overflow-wrap: anywhere; }
-figcaption strong { font-size: 1rem; }
+figcaption strong { min-width: 0; overflow: hidden; font-size: 1rem; text-overflow: ellipsis; white-space: nowrap; }
 figcaption span, .booking-status { color: var(--muted); font-size: .875rem; }
 
 .services li { position: relative; padding: .8rem 0 .9rem 1.6rem; border-bottom: 1px solid #393939; }
