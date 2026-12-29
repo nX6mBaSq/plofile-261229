@@ -105,7 +105,6 @@ main::before {
   pointer-events: none;
 }
 .flyer img { display: block; width: 100%; height: 100%; object-fit: contain; }
-.flyer-crop img { object-fit: cover; }
 .gray-scale {
   position: absolute;
   width: clamp(2rem, 12vw, 4rem);
