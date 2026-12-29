@@ -87,15 +87,24 @@ main::before {
 }
 
 .avatar {
+  position: relative;
   width: 70%;
   aspect-ratio: 1;
-  border: 1px solid #ddd;
   border-radius: 50%;
   overflow: hidden;
   background: #000;
 }
 
-.avatar img, .flyer img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.avatar img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+.avatar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px #ddd;
+  pointer-events: none;
+}
+.flyer img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .gray-scale {
   position: absolute;
   width: clamp(2rem, 12vw, 4rem);
@@ -129,7 +138,6 @@ h1 {
 }
 .social-icon:is(a):hover { border-color: #fff; background: #242424; }
 .social-icon .fa-brands { font-size: 1.125rem; }
-.showreel { margin-top: 1.125rem; color: var(--muted); font-size: .875rem; }
 
 .transition { position: relative; height: clamp(5.25rem, 19vw, 9rem); }
 .transition-tall { height: clamp(6.5rem, 25vw, 12rem); }
